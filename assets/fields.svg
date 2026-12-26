@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" width="240" height="300">
+<path fill="#b3c6ea" d="M0 0H240V300H0Z"/>
+<path fill="#859dcc" d="M0 92L240 7V300H0"/>
+<path fill="#586da4" d="M0 182L240 61V139L0 246Z"/>
+<path fill="#f6ce86" d="M0 262L240 144V300H0Z"/>
+<path fill="#bd804e" d="M0 0H157L0 54Z"/>
+<path d="M-8 0L240 278M0 245L240 139M0 89L240 6" stroke="#fdf2dc" stroke-width="6"/>
+<path fill="#364877" d="M0 265Q71 206 240 274V300H0Z"/>
+<path d="M131 73L202 149L153 175L83 99L40 122L110 199L69 220L-2 143" stroke="#fffce4" stroke-width="3" stroke-dasharray="7 5" fill="none"/>
+<g transform="translate(121 139) rotate(-24)">
+<path d="M-42 -32L42 32M42 -32L-42 32" stroke="#172d4c" stroke-width="11"/>
+<rect x="-17" y="-30" width="34" height="60" rx="12" fill="#172d4c"/><rect x="-11" y="-22" width="22" height="37" rx="7" fill="#fdf7d9"/>
+<circle cx="-42" cy="-32" r="24" fill="#fdf7d9" fill-opacity=".6" stroke="#172d4c" stroke-width="4"/><circle cx="-42" cy="-32" r="6" fill="#172d4c"/><circle cx="-42" cy="32" r="24" fill="#fdf7d9" fill-opacity=".6" stroke="#172d4c" stroke-width="4"/><circle cx="-42" cy="32" r="6" fill="#172d4c"/><circle cx="42" cy="-32" r="24" fill="#fdf7d9" fill-opacity=".6" stroke="#172d4c" stroke-width="4"/><circle cx="42" cy="-32" r="6" fill="#172d4c"/><circle cx="42" cy="32" r="24" fill="#fdf7d9" fill-opacity=".6" stroke="#172d4c" stroke-width="4"/><circle cx="42" cy="32" r="6" fill="#172d4c"/></g>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+<rect width="240" height="300" opacity=".13" filter="url(#grain)"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" width="240" height="300">
+<path fill="#a7d9ce" d="M0 0H240V300H0Z"/>
+<circle cx="158" cy="99" r="55" fill="#ffe5a3"/>
+<path fill="#67a59b" d="M0 123L60 76L108 150L180 104L225 128L240 112V300H0Z"/>
+<path fill="#29756e" d="M0 191L29 168L101 63L190 175L213 140L240 191V300H0Z"/>
+<path fill="#114a4f" d="M101 63L190 175L213 140L240 191V300H74L123 183L88 180L113 132Z"/>
+<path fill="#faffed" d="M53 133L101 63L156 132L132 119L118 121L98 95L87 124L79 117Z"/>
+<path fill="#86bfb2" d="M0 175Q85 230 240 183V300H0Z"/>
+<path fill="#113f43" d="M0 185L174 261L240 230V300H0Z"/>
+<path fill="#26615e" d="M240 183L9 300H240Z"/>
+<path d="M124 251L152 222L192 206Q210 197 178 195L72 191L87 175L71 150" stroke="#fff9ce" stroke-dasharray="5 4" fill="none" stroke-width="3"/>
+<circle cx="124" cy="251" r="7" fill="#fff9ce"/><circle cx="71" cy="150" r="7" fill="#fff9ce"/>
+<path transform="translate(33 126) scale(1.4)" fill="#112f37" d="M0 0L-8 26H-5L-13 43H-9L-18 63H18L9 43H13L5 26H8Z"/><path transform="translate(60 174) scale(0.95)" fill="#112f37" d="M0 0L-8 26H-5L-13 43H-9L-18 63H18L9 43H13L5 26H8Z"/><path transform="translate(172 263) scale(0.84)" fill="#112f37" d="M0 0L-8 26H-5L-13 43H-9L-18 63H18L9 43H13L5 26H8Z"/><path transform="translate(198 215) scale(1.5)" fill="#112f37" d="M0 0L-8 26H-5L-13 43H-9L-18 63H18L9 43H13L5 26H8Z"/><path transform="translate(227 192) scale(2)" fill="#112f37" d="M0 0L-8 26H-5L-13 43H-9L-18 63H18L9 43H13L5 26H8Z"/>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+<rect width="240" height="300" opacity=".13" filter="url(#grain)"/>
+</svg>

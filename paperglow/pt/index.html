@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Decalque uma foto no papel | PaperGlow</title>
+<meta name="description" content="Decalque uma foto no papel. Use a câmera AR ou a mesa de luz do PaperGlow. Suas fotos são grátis para sempre, sem assinatura semanal nem anúncios na tela de desenho.">
+<link rel="canonical" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/pt/">
+<link rel="alternate" hreflang="en" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<link rel="alternate" hreflang="es" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/es/">
+<link rel="alternate" hreflang="pt" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/pt/">
+<link rel="alternate" hreflang="ar" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/ar/">
+<link rel="alternate" hreflang="vi" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/vi/">
+<link rel="alternate" hreflang="x-default" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<meta property="og:title" content="Decalque uma foto no papel | PaperGlow">
+<meta property="og:description" content="Decalque uma foto no papel. Use a câmera AR ou a mesa de luz do PaperGlow. Suas fotos são grátis para sempre, sem assinatura semanal nem anúncios na tela de desenho.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkrider277.github.io/bunker-apps-hub/paperglow/pt/">
+<meta property="og:site_name" content="Bunker Technology">
+<link rel="icon" href="../../assets/mark.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PaperGlow",
+      "applicationCategory": "DesignApplication",
+      "url": "https://darkrider277.github.io/bunker-apps-hub/paperglow/pt/",
+      "operatingSystem": "Android, iOS",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.bunker.trace",
+        "https://apps.apple.com/us/app/paperglow-ar-trace-sketch/id6844180757"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "pt",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Posso usar papel grosso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim. Fixe o celular de 20 a 30 cm acima da folha e siga a guia AR na tela. Para papel fino, coloque a folha sobre a mesa de luz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "A grade aparece no PNG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sim, se estiver ativada ao baixar. Desative a grade para salvar apenas o desenho."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Preciso do Pro para decalcar minhas fotos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Não. Suas fotos têm acesso a todas as ferramentas e a tela de desenho nunca exibe anúncios."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="../../assets/photo.js"></script>
+</head>
+<body class="photo">
+<header><a class="brand" href="../../" dir="ltr"><img width="34" height="34" src="../../assets/mark.svg" alt="">Bunker Technology</a><nav dir="ltr"><a lang="en" href="../../paperglow/">English</a><a lang="es" href="../../paperglow/es/">Español</a><a lang="pt" href="../../paperglow/pt/" aria-current="page">Português</a><a lang="ar" href="../../paperglow/ar/">العربية</a><a lang="vi" href="../../paperglow/vi/">Tiếng Việt</a></nav></header>
+<main>
+<div class="hero"><div><small>PaperGlow</small><h1>Decalque uma foto no papel</h1><p>Use a câmera AR ou a mesa de luz do PaperGlow. Suas fotos são grátis para sempre, sem assinatura semanal nem anúncios na tela de desenho.</p></div><div class="stores"><a class="btn" href="https://play.google.com/store/apps/details?id=com.bunker.trace">Google Play ↗</a><a class="btn" href="https://apps.apple.com/us/app/paperglow-ar-trace-sketch/id6844180757">App Store ↗</a></div></div>
+<section class="tool studio">
+<div class="preview"><canvas id="drawing" role="img" aria-label="Prévia do desenho"></canvas></div>
+<div class="panel"><h2>Da foto ao desenho</h2><p>Escolha uma foto ou use o exemplo. O navegador processa a imagem neste aparelho, sem enviar nada a um servidor.</p>
+<div class="row"><label class="btn file">Escolher foto<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></label>
+<button id="sample">Usar exemplo</button></div>
+<p role="alert" id="error" hidden>Tente outra imagem JPEG, PNG ou WebP.</p>
+<label>Estilo<select id="mode"><option value="edge">Contorno · Detectar bordas</option><option value="pencil">Esboço a lápis</option><option value="tone">Sombreamento em 3 tons</option></select></label>
+<label>Detalhe <output for="detail">55</output><input type="range" id="detail" min="0" max="100" value="55"></label>
+<label class="check"><input type="checkbox" id="grid">Grade 3×3</label>
+<button class="btn" id="save">↓ &nbsp;Baixar PNG</button></div></section><section><h2>Sobre o PaperGlow</h2><dl><div><dt>Suas fotos</dt><dd>Decalque suas fotos sem limites e pratique com aulas em quatro passos, grátis para sempre.</dd></div>
+<div><dt>Privacidade</dt><dd>O aparelho processa as fotos e imagens da câmera offline. Não é preciso criar conta. As estatísticas anônimas ficam desativadas por padrão.</dd></div>
+<div><dt>Modelos Master</dt><dd>Assista a um anúncio opcional para liberar os modelos por 24 horas. A compra única do Pro libera todos para sempre e remove os anúncios de todo o aplicativo.</dd></div>
+</dl></section><section><h2>Perguntas frequentes</h2><details><summary>Posso usar papel grosso?</summary><p>Sim. Fixe o celular de 20 a 30 cm acima da folha e siga a guia AR na tela. Para papel fino, coloque a folha sobre a mesa de luz.</p></details>
+<details><summary>A grade aparece no PNG?</summary><p>Sim, se estiver ativada ao baixar. Desative a grade para salvar apenas o desenho.</p></details>
+<details><summary>Preciso do Pro para decalcar minhas fotos?</summary><p>Não. Suas fotos têm acesso a todas as ferramentas e a tela de desenho nunca exibe anúncios.</p></details>
+</section>
+</main>
+<footer><b dir="ltr">© 2026 Bunker Technology</b><span>Site sem anúncios nem rastreamento</span></footer>
+</body>
+</html>

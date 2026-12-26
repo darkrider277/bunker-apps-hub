@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Calca una foto en papel | PaperGlow</title>
+<meta name="description" content="Calca una foto en papel. Usa la cámara AR o la caja de luz de PaperGlow. Tus fotos son gratis para siempre, sin suscripción semanal ni anuncios en la pantalla de dibujo.">
+<link rel="canonical" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/es/">
+<link rel="alternate" hreflang="en" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<link rel="alternate" hreflang="es" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/es/">
+<link rel="alternate" hreflang="pt" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/pt/">
+<link rel="alternate" hreflang="ar" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/ar/">
+<link rel="alternate" hreflang="vi" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/vi/">
+<link rel="alternate" hreflang="x-default" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<meta property="og:title" content="Calca una foto en papel | PaperGlow">
+<meta property="og:description" content="Calca una foto en papel. Usa la cámara AR o la caja de luz de PaperGlow. Tus fotos son gratis para siempre, sin suscripción semanal ni anuncios en la pantalla de dibujo.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkrider277.github.io/bunker-apps-hub/paperglow/es/">
+<meta property="og:site_name" content="Bunker Technology">
+<link rel="icon" href="../../assets/mark.svg">
+<link rel="stylesheet" href="../../assets/style.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PaperGlow",
+      "applicationCategory": "DesignApplication",
+      "url": "https://darkrider277.github.io/bunker-apps-hub/paperglow/es/",
+      "operatingSystem": "Android, iOS",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.bunker.trace",
+        "https://apps.apple.com/us/app/paperglow-ar-trace-sketch/id6844180757"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "es",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "¿Puedo calcar en papel grueso?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí. Fija el teléfono a 20–30 cm de la hoja y sigue la guía AR en la pantalla. Para papel fino, coloca la hoja sobre la caja de luz."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Aparece la cuadrícula en el PNG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Sí, si la dejas activada al descargar. Desactívala para guardar solo el dibujo."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "¿Necesito Pro para calcar mis fotos?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Todas las herramientas están disponibles para tus fotos y la pantalla de dibujo nunca muestra anuncios."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="../../assets/photo.js"></script>
+</head>
+<body class="photo">
+<header><a class="brand" href="../../" dir="ltr"><img width="34" height="34" src="../../assets/mark.svg" alt="">Bunker Technology</a><nav dir="ltr"><a lang="en" href="../../paperglow/">English</a><a lang="es" href="../../paperglow/es/" aria-current="page">Español</a><a lang="pt" href="../../paperglow/pt/">Português</a><a lang="ar" href="../../paperglow/ar/">العربية</a><a lang="vi" href="../../paperglow/vi/">Tiếng Việt</a></nav></header>
+<main>
+<div class="hero"><div><small>PaperGlow</small><h1>Calca una foto en papel</h1><p>Usa la cámara AR o la caja de luz de PaperGlow. Tus fotos son gratis para siempre, sin suscripción semanal ni anuncios en la pantalla de dibujo.</p></div><div class="stores"><a class="btn" href="https://play.google.com/store/apps/details?id=com.bunker.trace">Google Play ↗</a><a class="btn" href="https://apps.apple.com/us/app/paperglow-ar-trace-sketch/id6844180757">App Store ↗</a></div></div>
+<section class="tool studio">
+<div class="preview"><canvas id="drawing" role="img" aria-label="Vista previa del dibujo"></canvas></div>
+<div class="panel"><h2>De foto a dibujo</h2><p>Elige una foto o prueba el ejemplo. La imagen se procesa en este navegador y nunca se sube a un servidor.</p>
+<div class="row"><label class="btn file">Elegir foto<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></label>
+<button id="sample">Usar ejemplo</button></div>
+<p role="alert" id="error" hidden>Prueba con otra imagen JPEG, PNG o WebP.</p>
+<label>Estilo<select id="mode"><option value="edge">Contorno · Detectar bordes</option><option value="pencil">Boceto a lápiz</option><option value="tone">Sombreado de 3 tonos</option></select></label>
+<label>Detalle <output for="detail">55</output><input type="range" id="detail" min="0" max="100" value="55"></label>
+<label class="check"><input type="checkbox" id="grid">Cuadrícula de 3×3</label>
+<button class="btn" id="save">↓ &nbsp;Descargar PNG</button></div></section><section><h2>Datos de PaperGlow</h2><dl><div><dt>Tus fotos</dt><dd>Calca tus fotos sin límites y practica con lecciones de cuatro pasos, gratis para siempre.</dd></div>
+<div><dt>Privacidad</dt><dd>Las fotos y las imágenes de la cámara se procesan sin conexión en tu dispositivo. No necesitas una cuenta. Las estadísticas anónimas están desactivadas por defecto.</dd></div>
+<div><dt>Plantillas Master</dt><dd>Puedes ver un anuncio para desbloquearlas durante 24 horas. Con un solo pago, Pro las desbloquea para siempre y elimina los anuncios de toda la aplicación.</dd></div>
+</dl></section><section><h2>Preguntas frecuentes</h2><details><summary>¿Puedo calcar en papel grueso?</summary><p>Sí. Fija el teléfono a 20–30 cm de la hoja y sigue la guía AR en la pantalla. Para papel fino, coloca la hoja sobre la caja de luz.</p></details>
+<details><summary>¿Aparece la cuadrícula en el PNG?</summary><p>Sí, si la dejas activada al descargar. Desactívala para guardar solo el dibujo.</p></details>
+<details><summary>¿Necesito Pro para calcar mis fotos?</summary><p>No. Todas las herramientas están disponibles para tus fotos y la pantalla de dibujo nunca muestra anuncios.</p></details>
+</section>
+</main>
+<footer><b dir="ltr">© 2026 Bunker Technology</b><span>Sitio sin anuncios ni rastreo</span></footer>
+</body>
+</html>

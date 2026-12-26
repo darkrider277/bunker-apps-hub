@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 300" width="240" height="300">
+<path fill="#ffdf9e" d="M0 0H240V300H0Z"/>
+<path d="M143 62q8 -1 12 6q4 -10 13 -10M119 49q6 0 8 4q3 -6 9 -7" fill="none" stroke="#344652" stroke-width="2"/><circle cx="88" cy="103" r="46" fill="#f07938"/>
+<path fill="#fff4d8" d="M0 115h144l-32 -4 -7 -6 -29 1 -20 -12 -56 9M142 87h98V62l-21 3 -12 11 -23 -3Z"/>
+<path fill="#cb8659" d="M0 147L55 116L143 161L220 98L240 101V300H0"/>
+<path fill="#716c43" d="M0 124L106 161L240 119V300H0"/>
+<path fill="#db9b3b" d="M0 153Q100 185 240 141V300H0"/>
+<path fill="#2f5346" d="M0 200Q59 237 240 186V300H0"/>
+<path fill="#34414a" stroke="#ffecbc" stroke-width="5" d="M129 162C155 172 53 182 125 193Q282 216 183 305H18Q202 226 116 204C22 176 153 172 129 162"/>
+<path fill="none" stroke="#ffebc0" stroke-width="4" stroke-dasharray="18 11" d="M91 310Q245 224 123 199"/>
+<path d="M68 210v-92" stroke="#283735" stroke-width="5"/>
+<path d="M68 86L31 145H105Z" stroke="#be4025" stroke-width="7" stroke-linejoin="round" fill="#ffeab2"/>
+<path d="M68 107v18m0 5v5" stroke="#283735" stroke-width="6"/>
+<g fill="#243f36"><path id="tree" d="M193 178V86Q169 129 180 164L193 195L205 141Z"/><use href="#tree" transform="translate(65 54) scale(.77)"/></g>
+<filter id="grain"><feTurbulence type="fractalNoise" baseFrequency=".68" numOctaves="3" stitchTiles="stitch"/></filter>
+<rect width="240" height="300" opacity=".13" filter="url(#grain)"/>
+</svg>

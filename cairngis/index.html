@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>DD, DMS &amp; UTM converter | CairnGIS</title>
+<meta name="description" content="Convert WGS 84 coordinates locally. Compare free and Pro offline GIS exports and coordinate systems in CairnGIS 1.0.1.">
+<link rel="canonical" href="https://darkrider277.github.io/bunker-apps-hub/cairngis/">
+
+<meta property="og:title" content="DD, DMS &amp; UTM converter | CairnGIS">
+<meta property="og:description" content="Convert WGS 84 coordinates locally. Compare free and Pro offline GIS exports and coordinate systems in CairnGIS 1.0.1.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkrider277.github.io/bunker-apps-hub/cairngis/">
+<meta property="og:site_name" content="Bunker Technology">
+<link rel="icon" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "CairnGIS",
+      "applicationCategory": "BusinessApplication",
+      "url": "https://darkrider277.github.io/bunker-apps-hub/cairngis/",
+      "operatingSystem": "Android, iOS",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.bunker.cairngis",
+        "https://apps.apple.com/us/app/cairngis-offline-field-survey/id6844366186"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Which exports stay free?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "GeoJSON, KML, CSV, Gapless .fmp and .cairnbackup exports remain free with no export limit."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I convert a southern hemisphere point?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Use a negative latitude in DD, add S in DMS or select S in UTM. The converter applies the southern false northing automatically."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does the browser tool convert national grids?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The web converter uses WGS 84 only. The national systems listed above are available in CairnGIS Pro."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="../assets/coords.js"></script>
+</head>
+<body class="coords">
+<header><a class="brand" href="../" dir="ltr"><img width="34" height="34" src="../assets/mark.svg" alt="">Bunker Technology</a></header>
+<main>
+<div class="hero"><div><small>CairnGIS</small><h1>Coordinate converter</h1>
+<p>Convert between decimal degrees, degrees–minutes–seconds and UTM on WGS 84. Your coordinates stay in this browser.</p></div><div class="stores"><a class="btn" href="https://play.google.com/store/apps/details?id=com.bunker.cairngis">Google Play ↗</a><a class="btn" href="https://apps.apple.com/us/app/cairngis-offline-field-survey/id6844366186">App Store ↗</a></div></div>
+<section class="tool converter">
+<form id="convert" class="panel">
+<h2>Enter coordinates</h2>
+<div class="row presets"><button type="button" data-point="21.0285,105.8542">Hanoi</button><button type="button" data-point="-33.856784,151.215297">Sydney</button><button type="button" data-point="-23.55052,-46.633308">São Paulo</button></div>
+<label>Input format<select id="format"><option value="dd">Decimal degrees (DD)</option><option value="dms">Degrees, minutes, seconds (DMS)</option><option value="utm">UTM · metres</option></select></label>
+<fieldset id="dd"><label>Latitude<input id="lat" value="21.0285"></label>
+<label>Longitude<input id="lon" value="105.8542"></label><p>Use negative values for south and west.</p></fieldset>
+<fieldset hidden id="dms"><label>Latitude (° ′ ″ N/S)<input id="dlat"></label>
+<label>Longitude (° ′ ″ E/W)<input id="dlon"></label><p>Separate values with spaces, e.g. 33 51 24.4 S.</p></fieldset>
+<fieldset hidden id="utm"><div class="two"><label>Zone (1–60)<input id="zone" inputmode="numeric"></label>
+<label>Hemisphere<select id="hem"><option>N</option><option>S</option></select></label></div>
+<label>Easting (m)<input id="east"></label><label>Northing (m)<input id="north"></label></fieldset>
+<button class="btn">Convert →</button><p id="error" role="alert"></p></form>
+<div class="panel results"><small>WGS 84 · Results</small><div id="result" role="status"></div>
+<p>UTM spans 80° S to 84° N. N and S denote hemispheres. Values are rounded for display.</p></div></section><section><h2>CairnGIS 1.0.1 app facts</h2><dl><div><dt>Offline fieldwork</dt><dd>Draw and measure parcels, distances and perimeters offline. Free includes up to 3 active projects, 250 features per project and one reference overlay.</dd></div>
+<div><dt>Privacy</dt><dd>0 ads, 0 Firebase SDKs and 0 cloud servers for field data. No account required.</dd></div>
+<div><dt>Optional Pro</dt><dd>Monthly, annual or lifetime access adds unlimited projects and features, GNSS averaging, visual stakeout and custom fields. Existing projects remain accessible after Pro expires.</dd></div>
+<div><dt>Accuracy</dt><dd>Field accuracy depends on your receiver and conditions. Heights use the WGS 84 ellipsoid. The schematic reference grid is illustrative. Grid resolution does not indicate positioning accuracy.</dd></div>
+</dl></section><section><h2>Offline exports</h2><table><thead><tr><th>Format</th><th>Contents</th><th>Access</th></tr></thead><tbody><tr><th scope="row">GeoJSON</th><td>RFC 7946 features</td><td>Free</td></tr>
+<tr><th scope="row">KML</th><td>Google Earth KML 2.2</td><td>Free</td></tr>
+<tr><th scope="row">CSV</th><td>Survey coordinates</td><td>Free</td></tr>
+<tr><th scope="row">.fmp</th><td>First eligible parcel as a <a href="https://gaplessmap.pages.dev">Gapless</a> area mission (fmp/1)</td><td>Free</td></tr>
+<tr><th scope="row">.cairnbackup</th><td>Workspace backup and restore</td><td>Free</td></tr>
+<tr><th scope="row">DXF (.dxf)</th><td>Layered CAD drawing, R2000</td><td>Pro</td></tr>
+<tr><th scope="row">Shapefile ZIP</th><td>.shp, .shx, .dbf, .prj and .cpg by geometry type</td><td>Pro</td></tr>
+<tr><th scope="row">GeoPackage (.gpkg)</th><td>GeoPackage 1.2 spatial database</td><td>Pro</td></tr>
+<tr><th scope="row">A4 PDF</th><td>Parcel diagram and coordinate schedule</td><td>Pro</td></tr>
+</tbody></table></section><section><h2>Project coordinate systems</h2><table><thead><tr><th>System</th><th>Coverage in the app</th><th>Access</th></tr></thead><tbody><tr><th scope="row">WGS 84</th><td>DD and DMS · EPSG:4326</td><td>Free</td></tr>
+<tr><th scope="row">WGS 84 / UTM</th><td>Auto zone · 1–60 north and south</td><td>Free</td></tr>
+<tr><th scope="row">ETRS89 / UTM</th><td>32N and 33N · EPSG:25832, 25833</td><td>Pro</td></tr>
+<tr><th scope="row">OSGB36</th><td>British National Grid · EPSG:27700 · approximate Helmert transform (~3 m)</td><td>Pro</td></tr>
+<tr><th scope="row">GDA2020 / MGA2020</th><td>Zones 50, 54, 55 and 56 · EPSG:7850, 7854, 7855, 7856</td><td>Pro</td></tr>
+<tr><th scope="row">NAD83 State Plane</th><td>US survey feet · Florida East (2236), New York Long Island (2263), California zone 3 (2227), Texas Central (2277)</td><td>Pro</td></tr>
+<tr><th scope="row">MGRS</th><td>Military Grid Reference System · 1 m grid</td><td>Pro</td></tr>
+</tbody></table></section><section><h2>Frequently asked questions</h2><details><summary>Which exports stay free?</summary><p>GeoJSON, KML, CSV, Gapless .fmp and .cairnbackup exports remain free with no export limit.</p></details>
+<details><summary>Can I convert a southern hemisphere point?</summary><p>Yes. Use a negative latitude in DD, add S in DMS or select S in UTM. The converter applies the southern false northing automatically.</p></details>
+<details><summary>Does the browser tool convert national grids?</summary><p>The web converter uses WGS 84 only. The national systems listed above are available in CairnGIS Pro.</p></details>
+</section>
+</main>
+<footer><b dir="ltr">© 2026 Bunker Technology</b><span>No ads or tracking on this site</span></footer>
+</body>
+</html>

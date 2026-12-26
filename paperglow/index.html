@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="index,follow">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' blob: data:; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>Trace a photo onto paper | PaperGlow</title>
+<meta name="description" content="Trace a photo onto paper. Use the AR camera or light box in PaperGlow. Your own photos are free forever, with no weekly subscription and no ads on the drawing screen.">
+<link rel="canonical" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<link rel="alternate" hreflang="en" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<link rel="alternate" hreflang="es" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/es/">
+<link rel="alternate" hreflang="pt" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/pt/">
+<link rel="alternate" hreflang="ar" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/ar/">
+<link rel="alternate" hreflang="vi" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/vi/">
+<link rel="alternate" hreflang="x-default" href="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<meta property="og:title" content="Trace a photo onto paper | PaperGlow">
+<meta property="og:description" content="Trace a photo onto paper. Use the AR camera or light box in PaperGlow. Your own photos are free forever, with no weekly subscription and no ads on the drawing screen.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://darkrider277.github.io/bunker-apps-hub/paperglow/">
+<meta property="og:site_name" content="Bunker Technology">
+<link rel="icon" href="../assets/mark.svg">
+<link rel="stylesheet" href="../assets/style.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "PaperGlow",
+      "applicationCategory": "DesignApplication",
+      "url": "https://darkrider277.github.io/bunker-apps-hub/paperglow/",
+      "operatingSystem": "Android, iOS",
+      "downloadUrl": [
+        "https://play.google.com/store/apps/details?id=com.bunker.trace",
+        "https://apps.apple.com/us/app/paperglow-ar-trace-sketch/id6844180757"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "inLanguage": "en",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can I trace on thick paper?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Mount your phone 20–30 cm above the page and follow the AR overlay on screen. For thin paper, place the sheet directly over the light box screen."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Will the grid appear in my PNG?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, if you leave the 3×3 grid on when you download. Turn it off for a clean drawing."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do I need Pro to trace a photo?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. Personal photos have no tool limits, and the drawing screen is always ad-free."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="../assets/photo.js"></script>
+</head>
+<body class="photo">
+<header><a class="brand" href="../" dir="ltr"><img width="34" height="34" src="../assets/mark.svg" alt="">Bunker Technology</a><nav dir="ltr"><a lang="en" href="../paperglow/" aria-current="page">English</a><a lang="es" href="../paperglow/es/">Español</a><a lang="pt" href="../paperglow/pt/">Português</a><a lang="ar" href="../paperglow/ar/">العربية</a><a lang="vi" href="../paperglow/vi/">Tiếng Việt</a></nav></header>
+<main>
+<div class="hero"><div><small>PaperGlow</small><h1>Trace a photo onto paper</h1><p>Use the AR camera or light box in PaperGlow. Your own photos are free forever, with no weekly subscription and no ads on the drawing screen.</p></div><div class="stores"><a class="btn" href="https://play.google.com/store/apps/details?id=com.bunker.trace">Google Play ↗</a><a class="btn" href="https://apps.apple.com/us/app/paperglow-ar-trace-sketch/id6844180757">App Store ↗</a></div></div>
+<section class="tool studio">
+<div class="preview"><canvas id="drawing" role="img" aria-label="Drawing preview"></canvas></div>
+<div class="panel"><h2>Photo to drawing</h2><p>Choose a photo or try the sample. Processing stays in this browser. Nothing is uploaded.</p>
+<div class="row"><label class="btn file">Choose photo<input type="file" id="file" accept="image/jpeg,image/png,image/webp"></label>
+<button id="sample">Use sample</button></div>
+<p role="alert" id="error" hidden>Try a different JPEG, PNG or WebP image.</p>
+<label>Style<select id="mode"><option value="edge">Outline · Edge detect</option><option value="pencil">Pencil sketch</option><option value="tone">3-tone shading</option></select></label>
+<label>Detail <output for="detail">55</output><input type="range" id="detail" min="0" max="100" value="55"></label>
+<label class="check"><input type="checkbox" id="grid">3×3 grid overlay</label>
+<button class="btn" id="save">↓ &nbsp;Download PNG</button></div></section><section><h2>PaperGlow app facts</h2><dl><div><dt>Your photos</dt><dd>Unlimited tracing and four-step lessons with your own photos are free forever.</dd></div>
+<div><dt>Privacy</dt><dd>Photos and camera frames are processed offline on your device. No account required. Anonymous usage statistics are off by default.</dd></div>
+<div><dt>Master templates</dt><dd>An optional rewarded ad unlocks Master templates for 24 hours. A one-time Pro purchase unlocks them permanently and removes ads throughout the app.</dd></div>
+</dl></section><section><h2>Frequently asked questions</h2><details><summary>Can I trace on thick paper?</summary><p>Yes. Mount your phone 20–30 cm above the page and follow the AR overlay on screen. For thin paper, place the sheet directly over the light box screen.</p></details>
+<details><summary>Will the grid appear in my PNG?</summary><p>Yes, if you leave the 3×3 grid on when you download. Turn it off for a clean drawing.</p></details>
+<details><summary>Do I need Pro to trace a photo?</summary><p>No. Personal photos have no tool limits, and the drawing screen is always ad-free.</p></details>
+</section>
+</main>
+<footer><b dir="ltr">© 2026 Bunker Technology</b><span>No ads or tracking on this site</span></footer>
+</body>
+</html>
