@@ -15,7 +15,9 @@ from urllib.parse import urljoin, urlsplit, unquote
 ROOT = Path(__file__).resolve().parent
 BASE = "https://darkrider277.github.io/bunker-apps-hub/"
 LANGS = {"en": "paperglow/", **{k: f"paperglow/{k}/" for k in ("es", "pt", "ar", "vi")}}
-PATHS = ["", *LANGS.values(), "gplx-2027/", "cairngis/"]
+WALL = {"en": "walltavi/", "vi": "walltavi/vi/"}
+WALL_ALTS = {k: BASE + v for k, v in WALL.items()}
+PATHS = ["", *LANGS.values(), "gplx-2027/", "cairngis/", *WALL.values()]
 URLS = [BASE + path for path in PATHS]
 ALTS = {k: BASE + v for k, v in {**LANGS, "x-default": LANGS["en"]}.items()}
 GOV = [
@@ -106,7 +108,7 @@ def link_target(page, ref, resource=False):
 def verify_page(path):
     source = read(path + "index.html")
     doc = Document(source)
-    lang = next((k for k, v in LANGS.items() if v == path), "vi" if path == "gplx-2027/" else "en")
+    lang = next((k for k, v in (*LANGS.items(), *WALL.items()) if v == path), "vi" if path == "gplx-2027/" else "en")
     check(doc.select("html", lang=lang) and (lang != "ar" or doc.select("html", dir="rtl")),
           f"{path}: wrong language or direction")
     check(doc.title.strip() and not re.search("DJI", doc.title, re.I), f"{path}: invalid title")
@@ -116,9 +118,10 @@ def verify_page(path):
     check(doc.select("meta", name="robots")[0]["content"] == "index,follow", f"{path}: robots directives")
     check([a.get("href") for a in doc.select("link", rel="canonical")] == [BASE + path],
           f"{path}: invalid canonical")
-    if path in LANGS.values():
+    alts = WALL_ALTS if path in WALL.values() else ALTS
+    if BASE + path in alts.values():
         links = doc.select("link", rel="alternate")
-        check(len(links) == len(ALTS) and {a.get("hreflang"): a.get("href") for a in links} == ALTS,
+        check(len(links) == len(alts) and {a.get("hreflang"): a.get("href") for a in links} == alts,
               f"{path}: alternate links")
     for tag, attrs in doc.tags:
         for key in ("href", "src", "poster", "action"):
@@ -149,9 +152,13 @@ def verify_page(path):
     check(types >= required, f"{path}: missing structured data")
     hrefs = {a.get("href") for a in doc.select("a")}
     if not path:
-        check({"./paperglow/", "./gplx-2027/", "./cairngis/", "https://gaplessmap.pages.dev"} <= hrefs,
+        check({"./paperglow/", "./gplx-2027/", "./cairngis/", "./walltavi/", "./walltavi/vi/", "https://gaplessmap.pages.dev"} <= hrefs,
               "Missing directory links")
-    if path:
+    if path in WALL.values():
+        play = ("https://play.google.com/store/apps/details?id=com.bunker.walltavi"
+                f"&utm_source=bunker_hub&utm_campaign=hub_walltavi_{lang}_v1")
+        check(play in hrefs, f"{path}: missing localized Play link")
+    elif path:
         package = "gplx" if path == "gplx-2027/" else "cairngis" if path == "cairngis/" else "trace"
         check("https://play.google.com/store/apps/details?id=com.bunker." + package in hrefs,
               f"{path}: missing Play link")
@@ -176,20 +183,23 @@ def verify_crawlers():
     check(xml.tag == ns + "urlset" and len(xml) == len(URLS) and
           {entry.findtext(ns + "loc") for entry in xml.findall(ns + "url")} == set(URLS), "sitemap.xml URLs")
     for entry in xml:
-        check(entry.findtext(ns + "lastmod") == "2026-12-26", "sitemap.xml date")
-        if entry.findtext(ns + "loc") in ALTS.values():
+        loc = entry.findtext(ns + "loc")
+        alts = WALL_ALTS if loc in WALL_ALTS.values() else ALTS
+        date = "2026-12-27" if loc == BASE or loc in WALL_ALTS.values() else "2026-12-26"
+        check(entry.findtext(ns + "lastmod") == date, "sitemap.xml date")
+        if loc in alts.values():
             links = entry.findall("{http://www.w3.org/1999/xhtml}link")
-            check(len(links) == len(ALTS) and {a.get("hreflang"): a.get("href") for a in links
-                  if a.get("rel") == "alternate"} == ALTS, "sitemap.xml alternates")
+            check(len(links) == len(alts) and {a.get("hreflang"): a.get("href") for a in links
+                  if a.get("rel") == "alternate"} == alts, "sitemap.xml alternates")
     llms = read("llms.txt")
     check(llms.startswith("# Bunker Technology") and all(s in llms for s in
-          [*URLS, "PaperGlow", "CairnGIS", "GPLX", "Gapless", "offline", "free", "no weekly",
+          [*URLS, "Walltavi", "PaperGlow", "CairnGIS", "GPLX", "Gapless", "offline", "free", "no weekly",
            "không đại diện cho bất kỳ cơ quan nhà nước nào"]), "llms.txt incomplete")
 
 
 def verify():
     check({p.relative_to(ROOT).as_posix() for p in ROOT.rglob("*.html")} ==
-          {p + "index.html" for p in PATHS}, "Expected exactly eight HTML pages")
+          {p + "index.html" for p in PATHS}, "Expected exactly ten HTML pages")
     check((ROOT / ".nojekyll").read_bytes() == b"", "Expected empty .nojekyll")
     for file in ROOT.rglob("*"):
         if file.suffix in {".html", ".js", ".css", ".svg", ".xml", ".txt"}:
@@ -206,7 +216,7 @@ def verify():
     verify_crawlers()
     keys = [p for p in ROOT.glob("*.txt") if re.fullmatch("[a-f0-9]{32}", p.stem)]
     check(len(keys) == 1 and keys[0].read_bytes() == keys[0].stem.encode(), "Invalid IndexNow key file")
-    print("Verified 8 pages, local links, structured data, languages, GPLX, crawler files and key.")
+    print("Verified 10 pages, local links, structured data, languages, GPLX, crawler files and key.")
     print("JavaScript syntax passed." if NODE else "Node unavailable, syntax check skipped.")
     return keys[0].stem
 
@@ -224,9 +234,9 @@ def submit(key):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    mode = parser.add_mutually_exclusive_group(required=True)
+    mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--verify", action="store_true", help="Local checks only")
-    mode.add_argument("--submit", action="store_true", help="Verify, then POST all eight URLs")
+    mode.add_argument("--submit", action="store_true", help="Verify, then POST all verified URLs")
     args = parser.parse_args()
     try:
         key = verify()

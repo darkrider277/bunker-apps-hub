@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="vi">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' blob:">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index,follow">
+<title>Ghi kích thước lên ảnh không dính logo | Walltavi</title>
+<meta name="description" content="Kiểm tra số đo thước dây hoặc laser từ hai đầu tường. Tải miễn phí ảnh PNG sạch hoặc bản vẽ DXF 2D đúng tỉ lệ.">
+<link rel="canonical" href="https://darkrider277.github.io/bunker-apps-hub/walltavi/vi/">
+<link rel="alternate" hreflang="en" href="https://darkrider277.github.io/bunker-apps-hub/walltavi/">
+<link rel="alternate" hreflang="vi" href="https://darkrider277.github.io/bunker-apps-hub/walltavi/vi/">
+<link rel="stylesheet" href="../walltavi-hub.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Walltavi",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "vi",
+      "description": "Kiểm tra số đo thước dây hoặc laser từ hai đầu tường. Tải miễn phí ảnh PNG sạch hoặc bản vẽ DXF 2D đúng tỉ lệ.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Ảnh có rời trình duyệt không?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Không. Trang xử lý trong bộ nhớ sau khi tải. Hãy lưu PNG trước khi thoát hoặc tải lại trang."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Nếu số đo bị lệch thì sao?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Hình vẽ lấy mốc bên trái. Công cụ không chia đều sai số. Kiểm tra lại cả hai tổng trước khi xuất DXF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Kiểm tra bản in PDF thế nào?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "In ở mức 100% và đo thanh chuẩn 100 mm. Đây không phải hồ sơ thiết kế được chứng nhận. Đo lại tại công trình trước khi cắt hoặc gia công."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="../walltavi-hub.js"></script>
+<header><strong>↔　Walltavi</strong><a href="../index.html">English</a></header>
+<main>
+<h1>Ghi kích thước lên ảnh không dính logo</h1><p>Kiểm tra số đo thước dây hoặc laser từ hai đầu tường. Tải miễn phí ảnh PNG sạch hoặc bản vẽ DXF 2D đúng tỉ lệ.</p>
+<section>
+<small>01　/　PNG</small><h2>Ghi số đo lên ảnh</h2>
+<p>Nhập số đo rồi kéo trên ảnh. Với inch, có thể nhập 12 1/16. Đổi ảnh sẽ xóa các nét vẽ.</p>
+<div><label>Ảnh trên máy<input id="file" type="file" accept="image/*"></label>
+<button id="sample">Mở mẫu tường bếp</button>
+<label>Số đo<input id="label" value="1200" required maxlength="24"></label>
+<label>Đơn vị<select id="photoUnit"><option>mm</option><option value="&quot;">in · 1/16″</option></select></label></div>
+<canvas id="photo" aria-label="Ghi kích thước lên ảnh không dính logo"></canvas>
+<div><button id="undo">Hoàn tác</button><button id="clear">Xóa hết</button>
+<button class="primary" id="png">Tải PNG không logo</button></div>
+</section>
+<section>
+<small>02　/　DXF</small><h2>Kiểm tra hai đầu tường</h2>
+<p>Đo từ mỗi đầu tường đến cạnh ô gần nhất và tâm ổ cắm. Nhập số thập phân hoặc phân số inch.</p>
+<label>Đơn vị bản vẽ <select id="unit"><option>mm</option><option>in</option></select></label>
+<div id="wall"><label>Rộng W<input value="3600" maxlength="20"></label>
+<label>Cao H<input value="2400" maxlength="20"></label>
+<label>Trái ô L<input value="1200" maxlength="20"></label>
+<label>Rộng ô w<input value="1000" maxlength="20"></label>
+<label>Phải ô R<input value="1400" maxlength="20"></label>
+<label>Cao bậu<input value="1050" maxlength="20"></label>
+<label>Cao ô<input value="1100" maxlength="20"></label>
+<label>Trái ổ L<input value="2850" maxlength="20"></label>
+<label>Phải ổ R<input value="750" maxlength="20"></label>
+<label>Cao từ sàn AFF<input value="1100" maxlength="20"></label>
+</div>
+<output id="status" aria-live="polite"></output>
+<svg id="view" role="img" aria-label="Mặt đứng tường"></svg>
+<div><button id="dxf" class="primary">Tải DXF</button>AC1015 / R2000 · 1:1</div>
+</section>
+<section><small>03　/　WALLTAVI</small>
+<h2>Walltavi trên điện thoại</h2>
+<div><a class="primary" href="https://play.google.com/store/apps/details?id=com.bunker.walltavi&amp;utm_source=bunker_hub&amp;utm_campaign=hub_walltavi_vi_v1">Google Play ↗</a><span>iOS · Sắp ra mắt</span></div>
+<h3>Miễn phí trọn đời</h3>
+<p>Từng ảnh hoặc từng tường. PNG không logo, kiểm tra tổng, DXF 2D, CSV các ô mở và PDF A4/Letter tỉ lệ 1:20, 1:25 hoặc 1:50.</p>
+<p>Không chèn logo. Xuất DXF và PDF miễn phí cho từng tường. Không quảng cáo khi ghi chú ảnh hoặc vẽ mặt đứng. Banner chỉ thỉnh thoảng hiện trong Dự án và Cài đặt. Bạn có thể xem video ngắn để dùng nhiều tường và xuất PDF hàng loạt trong 24 giờ.</p>
+<h3>Pro · $19.99 USD · Mua một lần</h3>
+<p>Gỡ mọi quảng cáo, mở dự án nhiều tường không giới hạn, xuất bộ PDF hàng loạt, thêm khung tên xưởng và xem lịch sử sửa đổi. Giá theo khu vực, không thuê bao.</p>
+<table><caption>Ngoại tuyến và quyền riêng tư</caption>
+<tr><th>Web</th><td>PNG và DXF ngoại tuyến sau khi tải trang. Không tải ảnh lên hay theo dõi.</td></tr>
+<tr><th>Android / iOS</th><td>Dự án lưu trên máy. AdMob và Firebase xử lý dữ liệu quảng cáo và sử dụng ứng dụng, không nhận nội dung dự án. Thanh toán cần mạng.</td></tr></table></section>
+<section><h2>Câu hỏi thường gặp</h2>
+<h3>Ảnh có rời trình duyệt không?</h3><p>Không. Trang xử lý trong bộ nhớ sau khi tải. Hãy lưu PNG trước khi thoát hoặc tải lại trang.</p><h3>Nếu số đo bị lệch thì sao?</h3><p>Hình vẽ lấy mốc bên trái. Công cụ không chia đều sai số. Kiểm tra lại cả hai tổng trước khi xuất DXF.</p><h3>Kiểm tra bản in PDF thế nào?</h3><p>In ở mức 100% và đo thanh chuẩn 100 mm. Đây không phải hồ sơ thiết kế được chứng nhận. Đo lại tại công trình trước khi cắt hoặc gia công.</p></section>
+</main><footer>Bunker Technology　/　Walltavi</footer></html>

@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'; img-src 'self' blob:">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="index,follow">
+<title>Mark photo dimensions without a watermark | Walltavi</title>
+<meta name="description" content="Check tape or laser measurements from both ends of a wall. Download a clean PNG or a scaled 2D DXF for free.">
+<link rel="canonical" href="https://darkrider277.github.io/bunker-apps-hub/walltavi/">
+<link rel="alternate" hreflang="en" href="https://darkrider277.github.io/bunker-apps-hub/walltavi/">
+<link rel="alternate" hreflang="vi" href="https://darkrider277.github.io/bunker-apps-hub/walltavi/vi/">
+<link rel="stylesheet" href="walltavi-hub.css">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "SoftwareApplication",
+      "name": "Walltavi",
+      "applicationCategory": "UtilitiesApplication",
+      "operatingSystem": "Web",
+      "inLanguage": "en",
+      "description": "Check tape or laser measurements from both ends of a wall. Download a clean PNG or a scaled 2D DXF for free.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Does my photo leave this browser?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. The page works in memory after loading. Reloading clears your work. Save the PNG before leaving."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What if the measurements disagree?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "The preview uses left offsets. We never average errors. Recheck both sums before exporting DXF."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I check a printed PDF?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Print at 100% and measure the 100 mm bar. These are not certified plans. Re-measure on site before cutting or fabrication."
+          }
+        }
+      ]
+    }
+  ]
+}</script>
+<script defer src="walltavi-hub.js"></script>
+<header><strong>↔　Walltavi</strong><a href="vi/index.html">Tiếng Việt</a></header>
+<main>
+<h1>Mark photo dimensions without a watermark</h1><p>Check tape or laser measurements from both ends of a wall. Download a clean PNG or a scaled 2D DXF for free.</p>
+<section>
+<small>01　/　PNG</small><h2>Annotate a photo</h2>
+<p>Enter your own measurement, then drag across the image. Use a fraction like 12 1/16 for inches. Replacing the image clears all marks.</p>
+<div><label>Local photo<input id="file" type="file" accept="image/*"></label>
+<button id="sample">Load Sample Kitchen Wall</button>
+<label>Label<input id="label" value="1200" required maxlength="24"></label>
+<label>Unit<select id="photoUnit"><option>mm</option><option value="&quot;">in · 1/16″</option></select></label></div>
+<canvas id="photo" aria-label="Mark photo dimensions without a watermark"></canvas>
+<div><button id="undo">Undo</button><button id="clear">Clear</button>
+<button class="primary" id="png">Download Clean PNG (0 Watermark)</button></div>
+</section>
+<section>
+<small>02　/　DXF</small><h2>Check both ends of a wall</h2>
+<p>Measure from each end to the nearest opening edge and to the outlet center. Enter decimals or inch fractions.</p>
+<label>Drawing units <select id="unit"><option>mm</option><option>in</option></select></label>
+<div id="wall"><label>Width W<input value="3600" maxlength="20"></label>
+<label>Height H<input value="2400" maxlength="20"></label>
+<label>Opening L<input value="1200" maxlength="20"></label>
+<label>Width w<input value="1000" maxlength="20"></label>
+<label>Opening R<input value="1400" maxlength="20"></label>
+<label>Sill<input value="1050" maxlength="20"></label>
+<label>Opening height<input value="1100" maxlength="20"></label>
+<label>Outlet L<input value="2850" maxlength="20"></label>
+<label>Outlet R<input value="750" maxlength="20"></label>
+<label>Above floor AFF<input value="1100" maxlength="20"></label>
+</div>
+<output id="status" aria-live="polite"></output>
+<svg id="view" role="img" aria-label="Wall elevation"></svg>
+<div><button id="dxf" class="primary">Download DXF</button>AC1015 / R2000 · 1:1</div>
+</section>
+<section><small>03　/　WALLTAVI</small>
+<h2>Walltavi on mobile</h2>
+<div><a class="primary" href="https://play.google.com/store/apps/details?id=com.bunker.walltavi&amp;utm_source=bunker_hub&amp;utm_campaign=hub_walltavi_en_v1">Google Play ↗</a><span>iOS · Coming soon</span></div>
+<h3>Free forever</h3>
+<p>One photo or wall at a time. Watermark-free PNG, sum checks, 2D DXF, opening CSV and A4/Letter PDF at 1:20, 1:25 or 1:50.</p>
+<p>No watermark. Single-wall DXF and PDF exports are free. No ads on the photo or elevation canvas. Occasional banners appear only in Projects and Settings. Watch an optional video for 24 hours of multi-wall work and batch PDF export.</p>
+<h3>Pro · $19.99 USD · One payment</h3>
+<p>Remove all ads and unlock unlimited multi-wall projects, batch PDF packets, shop title blocks and revision history. Regional prices vary. No subscription.</p>
+<table><caption>Offline use and privacy</caption>
+<tr><th>Web</th><td>PNG and DXF offline after loading. No uploads or tracking.</td></tr>
+<tr><th>Android / iOS</th><td>Projects stay on your device. AdMob and Firebase process ad and usage data outside your project files. Store billing requires a connection.</td></tr></table></section>
+<section><h2>Common questions</h2>
+<h3>Does my photo leave this browser?</h3><p>No. The page works in memory after loading. Reloading clears your work. Save the PNG before leaving.</p><h3>What if the measurements disagree?</h3><p>The preview uses left offsets. We never average errors. Recheck both sums before exporting DXF.</p><h3>How do I check a printed PDF?</h3><p>Print at 100% and measure the 100 mm bar. These are not certified plans. Re-measure on site before cutting or fabrication.</p></section>
+</main><footer>Bunker Technology　/　Walltavi</footer></html>

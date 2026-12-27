@@ -14,5 +14,6 @@
 
 ## Field tools
 
+- [Walltavi](https://darkrider277.github.io/bunker-apps-hub/walltavi/) · [Tiếng Việt](https://darkrider277.github.io/bunker-apps-hub/walltavi/vi/) marks photo dimensions without a watermark and checks wall sums. The mobile app exports single-wall DXF and scaled PDF for free. No ads on photo or elevation canvases. Optional video unlocks multi-wall work for 24 hours. One-time Pro removes ads.
 - [CairnGIS](https://darkrider277.github.io/bunker-apps-hub/cairngis/) offers offline field GIS with no ads, Firebase or cloud account. Free exports include GeoJSON, KML, CSV, Gapless .fmp and .cairnbackup. Pro adds DXF, Shapefile ZIP, GeoPackage and A4 PDF. The web converter uses WGS 84 DD, DMS and UTM. Field accuracy depends on the receiver and conditions.
 - [Gapless](https://gaplessmap.pages.dev) is a separate site for drone mapping and mission planning. A mission file does not grant permission to fly.
